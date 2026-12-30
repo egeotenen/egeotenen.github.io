@@ -3,6 +3,12 @@
 # - url / pdf / doi are optional links
 # Your name is highlighted automatically when written as "E. Otenen".
 
+- title: "More-Than-Human Simulated Interactions as Hybrid Intelligence for Contemporary Challenges"
+  authors: "H. A. Haxvig, G. Paludo, C. Bosco, E. Otenen, V. D’Andrea, M. Teli"
+  venue: "Workshops at the International Conference on Hybrid Human-Artificial Intelligence (HHAI)"
+  year: 2026
+  url: https://ceur-ws.org/Vol-4363/Morepaper1.pdf
+
 - title: "Care-in-Retrograde: Designing for Reproductive Health in the Aftermath of Roe"
   authors: "C. Bosco, E. Otenen, P. C. Shih, E. Kaziunas"
   venue: "CHI Conference on Human Factors in Computing Systems (CHI)"
@@ -15,7 +21,7 @@
   selected: true
 
 - title: "The First Reflection in Creative Experience (RiCE) Workshop"
-  authors: "C. Ford, O. Sutskova, S. R. Cox, S. Sterman, M. Kreminski, et al."
+  authors: "C. Ford, O. Sutskova, S. R. Cox, S. Sterman, M. Kreminski, R. Van Koningsbruggen, A. Wang, E. Otenen, K. Ross, G. Di Fede, Y. Li, S. Andolina, M. Bentvelzen, P. Hui, N. Bryan-Kinns"
   venue: "Conference on Creativity and Cognition (C&C)"
   year: 2026
 
@@ -104,3 +110,15 @@
   authors: "E. Otenen, C. Aydin"
   venue: "Proceedings of the Annual Meeting of the Cognitive Science Society (CogSci)"
   year: 2023
+
+- title: "Quantifying the Digital Phenotype of Loneliness on Twitter"
+  authors: "E. Otenen, O. C. Seckin, D. Valdez, J. Bollen"
+  venue: "Proceedings of the Annual Meeting of the Cognitive Science Society (CogSci)"
+  year: 2023
+  url: https://escholarship.org/uc/item/2r3874sx
+
+- title: "Locating Past and Future: The Influence of Spatial Ability on Time Representation"
+  authors: "E. Otenen, J. Kanero"
+  venue: "Proceedings of the Annual Meeting of the Cognitive Science Society (CogSci)"
+  year: 2022
+  url: https://escholarship.org/uc/item/5dm507tz
